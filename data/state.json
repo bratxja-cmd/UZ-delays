@@ -1,5 +1,9 @@
 {
+<<<<<<< Updated upstream
 "last_run_epoch": 1796819940.494476,
+=======
+"last_run_epoch": 1796820371.336151,
+>>>>>>> Stashed changes
 "tracks": {
 "001/002|ХАРКІВ-ПАС.": [
 {
@@ -171,7 +175,11 @@
 "delay_min": 34,
 "departure_date": "09.12",
 "instance_id": "005/006|ДНІПРО-ГОЛОВНИЙ@20261209-1355",
+<<<<<<< Updated upstream
 "last_seen_epoch": 1796819940.494476,
+=======
+"last_seen_epoch": 1796820371.336151,
+>>>>>>> Stashed changes
 "main": "fc8e86bb28d9e39b",
 "missed_runs": 0,
 "n_stops": 15,
@@ -233,14 +241,18 @@
 "delay_min": 45,
 "departure_date": "09.12",
 "instance_id": "005/006|ЯСІНЯ@20261209-1411",
+<<<<<<< Updated upstream
 "last_seen_epoch": 1796819940.494476,
+=======
+"last_seen_epoch": 1796820371.336151,
+>>>>>>> Stashed changes
 "main": "d37cc46bc5ec44b5",
 "missed_runs": 0,
 "n_stops": 17,
-"passed_count": 1,
+"passed_count": 2,
 "stop_hashes": {
 "0": "5e16c66892829297",
-"1": "92c38afb4c547f04",
+"1": "6454254677ae74da",
 "10": "6d1dee0b1ca9bc05",
 "11": "82cb26ab94f54d2c",
 "12": "9c5589af0c014bc4",
@@ -601,6 +613,7 @@
 }
 ],
 "037/038|УЖГОРОД": [
+<<<<<<< Updated upstream
 {
 "absent_since": 0,
 "delay_min": 38,
@@ -639,14 +652,54 @@
 }
 ],
 "041/042|ДНІПРО-ГОЛОВНИЙ": [
+=======
+>>>>>>> Stashed changes
 {
 "absent_since": 0,
+"delay_min": 36,
+"departure_date": "09.12",
+"instance_id": "037/038|УЖГОРОД@20261209-1446",
+"last_seen_epoch": 1796820371.336151,
+"main": "5c1c10a80d993085",
+"missed_runs": 0,
+"n_stops": 23,
+"passed_count": 1,
+"stop_hashes": {
+"0": "c5e3808d9f9c3b7a",
+"1": "45bedc89d48a1641",
+"10": "a7e976efb80f820d",
+"11": "0fe344c798a9af95",
+"12": "d5811ce14ae3dab8",
+"13": "9fe91eb20f18e97c",
+"14": "052a7ecdfadc495e",
+"15": "6ceb20fb72f58cff",
+"16": "9bfbc420dd2f9cbd",
+"17": "d5e7e8457647e0d4",
+"18": "a03ab9c14f5e2660",
+"19": "47442fc5242afe2e",
+"2": "88dca0e71e8d68ec",
+"20": "e39cd2c9ba2b7c47",
+"21": "d9fdd55c077ca10a",
+"22": "733642a38d1d6da4",
+"3": "9f482edb22df034a",
+"4": "d26a0818fd2222bd",
+"5": "588f31aba10f933b",
+"6": "4a99122c4e67d291",
+"7": "1c2ab31427d43b86",
+"8": "dfb68b8ca5265a79",
+"9": "3daa90107de1c6ee"
+}
+}
+],
+"041/042|ДНІПРО-ГОЛОВНИЙ": [
+{
+"absent_since": 1796820371.336151,
 "delay_min": 130,
 "departure_date": "08.12",
 "instance_id": "041/042|ДНІПРО-ГОЛОВНИЙ@20261208-2123",
 "last_seen_epoch": 1796819940.494476,
 "main": "db24542e33a64983",
-"missed_runs": 0,
+"missed_runs": 1,
 "n_stops": 0,
 "passed_count": 0,
 "stop_hashes": {}
@@ -1147,11 +1200,19 @@
 "delay_min": 130,
 "departure_date": "08.12",
 "instance_id": "081/082|КИЇВ-ПАС.@20261209-0008",
+<<<<<<< Updated upstream
 "last_seen_epoch": 1796819940.494476,
 "main": "d2745c509a49734f",
 "missed_runs": 0,
 "n_stops": 15,
 "passed_count": 14,
+=======
+"last_seen_epoch": 1796820371.336151,
+"main": "d2745c509a49734f",
+"missed_runs": 0,
+"n_stops": 16,
+"passed_count": 15,
+>>>>>>> Stashed changes
 "stop_hashes": {
 "0": "df3a383ece42d03c",
 "1": "428dd353ffd860ec",
@@ -1159,7 +1220,12 @@
 "11": "98bc9725861d5cf5",
 "12": "3421d22f85508f71",
 "13": "e2f09d6a890adb21",
+<<<<<<< Updated upstream
 "14": "1142ea8ed38a9a2c",
+=======
+"14": "6e78fec13ec12bed",
+"15": "90417ace7a1bcf8b",
+>>>>>>> Stashed changes
 "2": "6ff69f601f243504",
 "3": "8ae823d8948ddc74",
 "4": "6393a2123a791ff2",
@@ -1519,27 +1585,32 @@
 },
 {
 "absent_since": 0,
-"delay_min": 57,
+"delay_min": 67,
 "departure_date": "09.12",
 "instance_id": "119/120|ХЕЛМ@20261209-1355",
+<<<<<<< Updated upstream
 "last_seen_epoch": 1796819940.494476,
 "main": "32247fe42eb77e41",
+=======
+"last_seen_epoch": 1796820371.336151,
+"main": "ed161dd3221b098c",
+>>>>>>> Stashed changes
 "missed_runs": 0,
 "n_stops": 12,
 "passed_count": 2,
 "stop_hashes": {
 "0": "14155de261fca681",
 "1": "ec0d1bfdbfe60003",
-"10": "64d4f4c4b2cfc25e",
-"11": "2b63c13d25443e4f",
-"2": "54e036c62811bfef",
-"3": "41999b15887e5b79",
-"4": "427123cb659c003b",
-"5": "9298a68769bbd828",
-"6": "a6822bbebb0a8d92",
-"7": "79bb9ef845a828a2",
-"8": "19df710ead5cb99b",
-"9": "17c1853d316051dc"
+"10": "0b23a9288b559d5f",
+"11": "f633921e3ac23031",
+"2": "d4a4efb18f2795ed",
+"3": "23971a860362206c",
+"4": "a2b3b25c67f527e7",
+"5": "5e8ed1bbc0f3c522",
+"6": "baf68c483af795e1",
+"7": "64295b9a5b9268b6",
+"8": "615f30168578aeaf",
+"9": "d1c301de5a27cb7a"
 }
 }
 ],
@@ -2050,11 +2121,16 @@
 },
 {
 "absent_since": 0,
-"delay_min": 46,
+"delay_min": 45,
 "departure_date": "09.12",
 "instance_id": "705/706|ПЕРЕМИШЛЬ@20261209-1140",
+<<<<<<< Updated upstream
 "last_seen_epoch": 1796819940.494476,
 "main": "34aeae0c1ea97218",
+=======
+"last_seen_epoch": 1796820371.336151,
+"main": "3ef4450a7d7e7db4",
+>>>>>>> Stashed changes
 "missed_runs": 0,
 "n_stops": 8,
 "passed_count": 5,
@@ -2064,9 +2140,9 @@
 "2": "3dec4763b70fbbe1",
 "3": "fad5358dfd4eaa74",
 "4": "ee3023f341423260",
-"5": "6bec1fc34d8fe438",
-"6": "55969e47149940bf",
-"7": "8d4684e859b44c65"
+"5": "6f1ce4772621634f",
+"6": "0fcdc4992ddea269",
+"7": "d2091c5f59565497"
 }
 }
 ],
@@ -2159,34 +2235,44 @@
 },
 {
 "absent_since": 0,
-"delay_min": 41,
+"delay_min": 39,
 "departure_date": "09.12",
 "instance_id": "749/750|КИЇВ-ПАС.@20261209-1355",
+<<<<<<< Updated upstream
 "last_seen_epoch": 1796819940.494476,
 "main": "0df781a9a3b2427e",
+=======
+"last_seen_epoch": 1796820371.336151,
+"main": "da17d94701d7f6f9",
+>>>>>>> Stashed changes
 "missed_runs": 0,
 "n_stops": 8,
 "passed_count": 2,
 "stop_hashes": {
 "0": "985505648525ed11",
 "1": "dff2dd5b9098060b",
-"2": "f8313270e804380a",
-"3": "3582c47974b62132",
-"4": "8aa08689adbe4aeb",
-"5": "3053ebaa9a6f84a9",
-"6": "af8d6499274df0b1",
-"7": "d622d60438179afc"
+"2": "265bd111b2588ace",
+"3": "0d742ceacab453b4",
+"4": "3a8ea812ffbca215",
+"5": "917e26ea8cf8127d",
+"6": "8ad17d581ede4667",
+"7": "7bf4742949dc9502"
 }
 }
 ],
 "749/750|УЖГОРОД": [
 {
 "absent_since": 0,
-"delay_min": 52,
+"delay_min": 47,
 "departure_date": "09.12",
 "instance_id": "749/750|УЖГОРОД@20261209-1010",
+<<<<<<< Updated upstream
 "last_seen_epoch": 1796819940.494476,
 "main": "62980a5a896a4e7a",
+=======
+"last_seen_epoch": 1796820371.336151,
+"main": "910699cfe107af39",
+>>>>>>> Stashed changes
 "missed_runs": 0,
 "n_stops": 9,
 "passed_count": 8,
@@ -2199,18 +2285,26 @@
 "5": "fa3c943765833352",
 "6": "b312e36ac3bac7b3",
 "7": "322f99f3100e3171",
-"8": "29a8512404414c7c"
+"8": "44de45720bd6fe67"
 }
 }
 ],
 "773/774|ЖМЕРИНКА-ПАС.": [
 {
 "absent_since": 0,
+<<<<<<< Updated upstream
 "delay_min": 77,
 "departure_date": "09.12",
 "instance_id": "773/774|ЖМЕРИНКА-ПАС.@20261209-1151",
 "last_seen_epoch": 1796819940.494476,
 "main": "561f889a9c537f8a",
+=======
+"delay_min": 74,
+"departure_date": "09.12",
+"instance_id": "773/774|ЖМЕРИНКА-ПАС.@20261209-1151",
+"last_seen_epoch": 1796820371.336151,
+"main": "3e86327bfea3848f",
+>>>>>>> Stashed changes
 "missed_runs": 0,
 "n_stops": 18,
 "passed_count": 14,
@@ -2221,10 +2315,17 @@
 "11": "a4d3e781c10e7c0b",
 "12": "b595736390f5423c",
 "13": "74dc83759dd8fdd3",
+<<<<<<< Updated upstream
 "14": "cb0c4c19923f8f36",
 "15": "81edec7d03750d48",
 "16": "954f22310412b472",
 "17": "13fe9916d389d11c",
+=======
+"14": "88c14e9af4ec353b",
+"15": "c4c5fe78620a7a7b",
+"16": "c2c9fece66a2d861",
+"17": "b919d97f930b2abb",
+>>>>>>> Stashed changes
 "2": "d1ca70be7c279c7d",
 "3": "2224d4c3c180e39e",
 "4": "0829e88ea294625a",

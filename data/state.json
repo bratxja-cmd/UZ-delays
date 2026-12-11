@@ -1,5 +1,5 @@
 {
-"last_run_epoch": 1796993532.23385,
+"last_run_epoch": 1796994574.533345,
 "tracks": {
 "001/002|ХАРКІВ-ПАС.": [
 {
@@ -9,7 +9,7 @@
 "instance_id": "001/002|ХАРКІВ-ПАС.@20261210-2208",
 "last_seen_epoch": 1796980941.422466,
 "main": "212118a7281000a2",
-"missed_runs": 9,
+"missed_runs": 10,
 "n_stops": 16,
 "passed_count": 14,
 "stop_hashes": {
@@ -40,7 +40,7 @@
 "instance_id": "003/004|УЖГОРОД@20261210-2137",
 "last_seen_epoch": 1796955827.888566,
 "main": "5c28622f6d03ad3f",
-"missed_runs": 25,
+"missed_runs": 26,
 "n_stops": 15,
 "passed_count": 12,
 "stop_hashes": {
@@ -70,7 +70,7 @@
 "instance_id": "005/006|ЯСІНЯ@20261211-0923",
 "last_seen_epoch": 1796980941.422466,
 "main": "aaf6a5fcea69a406",
-"missed_runs": 9,
+"missed_runs": 10,
 "n_stops": 22,
 "passed_count": 20,
 "stop_hashes": {
@@ -107,7 +107,7 @@
 "instance_id": "007/008|КИЇВ-ПАС.@20261210-2253",
 "last_seen_epoch": 1796971904.478249,
 "main": "3c98daa4cf499f1b",
-"missed_runs": 15,
+"missed_runs": 16,
 "n_stops": 5,
 "passed_count": 4,
 "stop_hashes": {
@@ -127,7 +127,7 @@
 "instance_id": "007/008|ОДЕСА-ГОЛОВНА@20261211-0523",
 "last_seen_epoch": 1796975631.829754,
 "main": "c081d087e733356d",
-"missed_runs": 13,
+"missed_runs": 14,
 "n_stops": 10,
 "passed_count": 10,
 "stop_hashes": {
@@ -152,7 +152,7 @@
 "instance_id": "007/008|ЧЕРНІВЦІ@20261211-0707",
 "last_seen_epoch": 1796966638.80211,
 "main": "7ecee5c2f11111ef",
-"missed_runs": 18,
+"missed_runs": 19,
 "n_stops": 7,
 "passed_count": 6,
 "stop_hashes": {
@@ -174,7 +174,7 @@
 "instance_id": "013/014|УЖГОРОД@20261211-0923",
 "last_seen_epoch": 1796975631.829754,
 "main": "44600e3350434171",
-"missed_runs": 13,
+"missed_runs": 14,
 "n_stops": 19,
 "passed_count": 19,
 "stop_hashes": {
@@ -200,6 +200,31 @@
 }
 }
 ],
+"015/016|ХАРКІВ-ПАС.": [
+{
+"absent_since": 0,
+"delay_min": 31,
+"departure_date": "11.12",
+"instance_id": "015/016|ХАРКІВ-ПАС.@20261211-1509",
+"last_seen_epoch": 1796994574.533345,
+"main": "a43e33c5e725a07c",
+"missed_runs": 0,
+"n_stops": 10,
+"passed_count": 2,
+"stop_hashes": {
+"0": "873a6c150ce0b9ee",
+"1": "f4c58640f98ba80b",
+"2": "38271c3bd62af19b",
+"3": "5db1d9e3de17d522",
+"4": "c339ae27fc9cc310",
+"5": "60ffac12ce89e9d0",
+"6": "e3442acb2ebf2dbd",
+"7": "e8add254a676592c",
+"8": "8230f1fd7a0e64ae",
+"9": "29a405e9a41f6cae"
+}
+}
+],
 "017/018|ХАРКІВ-ПАС.": [
 {
 "absent_since": 1796980941.422466,
@@ -208,7 +233,7 @@
 "instance_id": "017/018|ХАРКІВ-ПАС.@20261210-2253",
 "last_seen_epoch": 1796980178.963406,
 "main": "8ff88ad93ba27e0a",
-"missed_runs": 10,
+"missed_runs": 11,
 "n_stops": 13,
 "passed_count": 12,
 "stop_hashes": {
@@ -236,7 +261,7 @@
 "instance_id": "019/020|КИЇВ-ПАС.@20261211-0352",
 "last_seen_epoch": 1796957634.494588,
 "main": "6eb3ce042fa7978d",
-"missed_runs": 24,
+"missed_runs": 25,
 "n_stops": 4,
 "passed_count": 3,
 "stop_hashes": {
@@ -255,7 +280,7 @@
 "instance_id": "019/020|ХЕЛМ@20261211-0523",
 "last_seen_epoch": 1796985501.235345,
 "main": "bc62ef6371253417",
-"missed_runs": 7,
+"missed_runs": 8,
 "n_stops": 4,
 "passed_count": 4,
 "stop_hashes": {
@@ -274,7 +299,7 @@
 "instance_id": "021/022|ЛЬВІВ@20261211-0123",
 "last_seen_epoch": 1796948626.923432,
 "main": "0b34fd535e147abc",
-"missed_runs": 28,
+"missed_runs": 29,
 "n_stops": 14,
 "passed_count": 7,
 "stop_hashes": {
@@ -303,7 +328,7 @@
 "instance_id": "023/024|КИЇВ-ПАС.@20261210-2339",
 "last_seen_epoch": 1796984635.431424,
 "main": "c99fde336f258e54",
-"missed_runs": 8,
+"missed_runs": 9,
 "n_stops": 5,
 "passed_count": 4,
 "stop_hashes": {
@@ -323,7 +348,7 @@
 "instance_id": "027/028|ЧОП@20261210-2339",
 "last_seen_epoch": 1796980178.963406,
 "main": "0aaf9d929da7403b",
-"missed_runs": 10,
+"missed_runs": 11,
 "n_stops": 5,
 "passed_count": 5,
 "stop_hashes": {
@@ -343,7 +368,7 @@
 "instance_id": "031/032|КИЇВ-ПАС.@20261210-2253",
 "last_seen_epoch": 1796978317.185861,
 "main": "e18dc6df9494089b",
-"missed_runs": 12,
+"missed_runs": 13,
 "n_stops": 9,
 "passed_count": 8,
 "stop_hashes": {
@@ -367,7 +392,7 @@
 "instance_id": "031/032|ПЕРЕМИШЛЬ@20261210-2253",
 "last_seen_epoch": 1796966638.80211,
 "main": "53e6c81f850fc398",
-"missed_runs": 18,
+"missed_runs": 19,
 "n_stops": 7,
 "passed_count": 6,
 "stop_hashes": {
@@ -389,7 +414,7 @@
 "instance_id": "037/038|ДНІПРО-ГОЛОВНИЙ@20261211-0523",
 "last_seen_epoch": 1796959437.986398,
 "main": "5554ed9dceeca75c",
-"missed_runs": 23,
+"missed_runs": 24,
 "n_stops": 10,
 "passed_count": 9,
 "stop_hashes": {
@@ -414,7 +439,7 @@
 "instance_id": "037/038|КИЇВ-ПАС.@20261211-0123",
 "last_seen_epoch": 1796975631.829754,
 "main": "07f36973ec50a531",
-"missed_runs": 13,
+"missed_runs": 14,
 "n_stops": 11,
 "passed_count": 10,
 "stop_hashes": {
@@ -440,7 +465,7 @@
 "instance_id": "037/038|УЖГОРОД@20261210-2137",
 "last_seen_epoch": 1796966638.80211,
 "main": "af119053380895dc",
-"missed_runs": 18,
+"missed_runs": 19,
 "n_stops": 24,
 "passed_count": 23,
 "stop_hashes": {
@@ -472,38 +497,39 @@
 },
 {
 "absent_since": 0,
-"delay_min": 47,
+"delay_min": 45,
 "departure_date": "11.12",
 "instance_id": "037/038|УЖГОРОД@20261211-1438",
-"last_seen_epoch": 1796993532.23385,
-"main": "b841fc0606a86b7e",
+"last_seen_epoch": 1796994574.533345,
+"main": "2d0423d3e2c4e2a1",
 "missed_runs": 0,
-"n_stops": 23,
-"passed_count": 1,
+"n_stops": 24,
+"passed_count": 2,
 "stop_hashes": {
 "0": "f812ffda167d70f0",
-"1": "79ea53ab9c6993ca",
-"10": "8cf1d77995fc065d",
-"11": "887c60734f6af028",
-"12": "23cce7f7cc141089",
-"13": "43893381cff10f91",
-"14": "d3e36fb75565dc3f",
-"15": "2f28362c6d95df15",
-"16": "d5656bd3de5178b4",
-"17": "24ee4071dd30baaa",
-"18": "ddee0c65fa9c7213",
-"19": "e232ade9581b7f1a",
-"2": "4864c2e4d3eb5882",
-"20": "4661523dc57c0088",
-"21": "68d30465c360f976",
-"22": "4aa615b58ebbbfb6",
-"3": "90f6fef2f2dea8a2",
-"4": "d015f0a5d0990ab5",
-"5": "22b8090de7e4bc7d",
-"6": "832cba4e45538782",
-"7": "e95dcc677306442b",
-"8": "e7ac8cdcb7ed88e5",
-"9": "26bb504a1fd16fd0"
+"1": "626d5347b40a89e2",
+"10": "b7e4cbe5562a8036",
+"11": "bb8ab5e4ea1b429a",
+"12": "e8d5e974898fb3ab",
+"13": "22d7836454181e51",
+"14": "54984a0570700298",
+"15": "7fbdeae2bcd8ec3c",
+"16": "ff6365bc8c719e3b",
+"17": "9dde2590f13c27fc",
+"18": "617a1eae30b60126",
+"19": "55b56e73b5300e9f",
+"2": "20ca503adcf1769f",
+"20": "f3eb967884ab4e97",
+"21": "e306605285f1cfba",
+"22": "abed62eb1077fa84",
+"23": "ed47dbb87e6d9399",
+"3": "61256fe6fc558b6e",
+"4": "c3e0d35016b0b65f",
+"5": "aa7b70a8885bb4f8",
+"6": "cab53b942a7fd0c4",
+"7": "4fd165b83bc8463a",
+"8": "3bfd0f2f5b3f8634",
+"9": "d4131fb946be01d2"
 }
 }
 ],
@@ -515,7 +541,7 @@
 "instance_id": "041/042|ТРУСКАВЕЦЬ@20261211-0923",
 "last_seen_epoch": 1796980941.422466,
 "main": "e1d0a5305befaf72",
-"missed_runs": 9,
+"missed_runs": 10,
 "n_stops": 32,
 "passed_count": 30,
 "stop_hashes": {
@@ -562,7 +588,7 @@
 "instance_id": "043/044|ІВАНО-ФРАНКІВСЬК@20261211-1038",
 "last_seen_epoch": 1796978317.185861,
 "main": "63cca903841dec17",
-"missed_runs": 12,
+"missed_runs": 13,
 "n_stops": 15,
 "passed_count": 14,
 "stop_hashes": {
@@ -592,7 +618,7 @@
 "instance_id": "043/044|ЧЕРКАСИ@20261210-2208",
 "last_seen_epoch": 1796985501.235345,
 "main": "d368accae5249ffc",
-"missed_runs": 7,
+"missed_runs": 8,
 "n_stops": 16,
 "passed_count": 15,
 "stop_hashes": {
@@ -623,7 +649,7 @@
 "instance_id": "045/046|КИЇВ-ПАС.@20261210-2137",
 "last_seen_epoch": 1796933311.760968,
 "main": "f4c2ab907415e43b",
-"missed_runs": 34,
+"missed_runs": 35,
 "n_stops": 18,
 "passed_count": 3,
 "stop_hashes": {
@@ -656,7 +682,7 @@
 "instance_id": "049/050|КИЇВ-ПАС.@20261210-2253",
 "last_seen_epoch": 1796975631.829754,
 "main": "6f9bd98967a75c71",
-"missed_runs": 13,
+"missed_runs": 14,
 "n_stops": 9,
 "passed_count": 8,
 "stop_hashes": {
@@ -680,7 +706,7 @@
 "instance_id": "049/050|ТРУСКАВЕЦЬ@20261211-0123",
 "last_seen_epoch": 1796966638.80211,
 "main": "f386b0c58b4522a6",
-"missed_runs": 18,
+"missed_runs": 19,
 "n_stops": 8,
 "passed_count": 7,
 "stop_hashes": {
@@ -703,7 +729,7 @@
 "instance_id": "051/052|КИЇВ-ПАС.@20261210-2208",
 "last_seen_epoch": 1796970288.892331,
 "main": "383cbbcadfea8613",
-"missed_runs": 17,
+"missed_runs": 18,
 "n_stops": 3,
 "passed_count": 2,
 "stop_hashes": {
@@ -721,7 +747,7 @@
 "instance_id": "051/052|ПЕРЕМИШЛЬ@20261211-0352",
 "last_seen_epoch": 1796975631.829754,
 "main": "06eed10ef89a6bc5",
-"missed_runs": 13,
+"missed_runs": 14,
 "n_stops": 4,
 "passed_count": 4,
 "stop_hashes": {
@@ -740,7 +766,7 @@
 "instance_id": "055/056|КИЇВ-ПАС.@20261210-2208",
 "last_seen_epoch": 1796971904.478249,
 "main": "a7adfa0066589655",
-"missed_runs": 15,
+"missed_runs": 16,
 "n_stops": 22,
 "passed_count": 20,
 "stop_hashes": {
@@ -777,7 +803,7 @@
 "instance_id": "055/056|РАХІВ@20261211-0638",
 "last_seen_epoch": 1796971904.478249,
 "main": "d00720290e9cec1d",
-"missed_runs": 15,
+"missed_runs": 16,
 "n_stops": 20,
 "passed_count": 19,
 "stop_hashes": {
@@ -812,7 +838,7 @@
 "instance_id": "061/062|КРЕМЕНЧУК-ПАС.@20261210-2137",
 "last_seen_epoch": 1796948626.923432,
 "main": "7b7c4f412b0fcadb",
-"missed_runs": 28,
+"missed_runs": 29,
 "n_stops": 16,
 "passed_count": 10,
 "stop_hashes": {
@@ -843,7 +869,7 @@
 "instance_id": "065/066|КРЕМЕНЧУК-ПАС.@20261210-2137",
 "last_seen_epoch": 1796948626.923432,
 "main": "ebba316bed7707f0",
-"missed_runs": 28,
+"missed_runs": 29,
 "n_stops": 13,
 "passed_count": 10,
 "stop_hashes": {
@@ -871,7 +897,7 @@
 "instance_id": "067/068|ВАРШАВА ЗАХОДНЯ@20261211-0523",
 "last_seen_epoch": 1796984635.431424,
 "main": "17c19afb6c7aa3de",
-"missed_runs": 8,
+"missed_runs": 9,
 "n_stops": 16,
 "passed_count": 15,
 "stop_hashes": {
@@ -902,7 +928,7 @@
 "instance_id": "067/068|КИЇВ-ПАС.@20261211-0352",
 "last_seen_epoch": 1796990865.02531,
 "main": "c80ffd41b77774e2",
-"missed_runs": 3,
+"missed_runs": 4,
 "n_stops": 16,
 "passed_count": 3,
 "stop_hashes": {
@@ -933,7 +959,7 @@
 "instance_id": "069/070|ПЕРЕМИШЛЬ@20261211-0824",
 "last_seen_epoch": 1796975631.829754,
 "main": "1e16ebca52db0be1",
-"missed_runs": 13,
+"missed_runs": 14,
 "n_stops": 15,
 "passed_count": 11,
 "stop_hashes": {
@@ -963,7 +989,7 @@
 "instance_id": "073/074|ПЕРЕМИШЛЬ@20261210-2137",
 "last_seen_epoch": 1796955827.888566,
 "main": "d6b11bf15fe2f206",
-"missed_runs": 25,
+"missed_runs": 26,
 "n_stops": 9,
 "passed_count": 6,
 "stop_hashes": {
@@ -987,7 +1013,7 @@
 "instance_id": "075/076|КИЇВ-ПАС.@20261211-0251",
 "last_seen_epoch": 1796963917.690532,
 "main": "9065edb47cf03897",
-"missed_runs": 21,
+"missed_runs": 22,
 "n_stops": 9,
 "passed_count": 8,
 "stop_hashes": {
@@ -1011,7 +1037,7 @@
 "instance_id": "075/076|КРИВИЙ РІГ-ГОЛОВНИЙ@20261211-0251",
 "last_seen_epoch": 1796961192.608195,
 "main": "4925efea2163cf78",
-"missed_runs": 22,
+"missed_runs": 23,
 "n_stops": 6,
 "passed_count": 5,
 "stop_hashes": {
@@ -1027,11 +1053,11 @@
 "081/082|КИЇВ-ПАС.": [
 {
 "absent_since": 0,
-"delay_min": 179,
+"delay_min": 182,
 "departure_date": "10.12",
 "instance_id": "081/082|КИЇВ-ПАС.@20261211-0123",
-"last_seen_epoch": 1796993532.23385,
-"main": "19be0232fd3a5a74",
+"last_seen_epoch": 1796994574.533345,
+"main": "7d372b8176b15c6f",
 "missed_runs": 0,
 "n_stops": 14,
 "passed_count": 13,
@@ -1041,7 +1067,7 @@
 "10": "3a28b28397dc65eb",
 "11": "1153a9cb55fa59da",
 "12": "d93adea61111ff58",
-"13": "27132e29c7f18f53",
+"13": "1c9719f3c280e25e",
 "2": "eed9b6fa5ed8c545",
 "3": "d9dc3d41cca76881",
 "4": "3188ccaf3ca9b31b",
@@ -1061,7 +1087,7 @@
 "instance_id": "081/082|УЖГОРОД@20261210-2339",
 "last_seen_epoch": 1796966638.80211,
 "main": "fcebc9dfe6c8df0e",
-"missed_runs": 18,
+"missed_runs": 19,
 "n_stops": 13,
 "passed_count": 12,
 "stop_hashes": {
@@ -1089,7 +1115,7 @@
 "instance_id": "091/092|КИЇВ-ПАС.@20261211-0123",
 "last_seen_epoch": 1796971904.478249,
 "main": "ceb36a68eb56d5c3",
-"missed_runs": 15,
+"missed_runs": 16,
 "n_stops": 6,
 "passed_count": 5,
 "stop_hashes": {
@@ -1110,7 +1136,7 @@
 "instance_id": "093/094|ХАРКІВ-ПАС.@20261211-0138",
 "last_seen_epoch": 1796991853.914618,
 "main": "f38544bc8df8efda",
-"missed_runs": 2,
+"missed_runs": 3,
 "n_stops": 8,
 "passed_count": 7,
 "stop_hashes": {
@@ -1133,7 +1159,7 @@
 "instance_id": "093/094|ХАРКІВ-ПАСАЖИРСЬКИЙ@20261211-0123",
 "last_seen_epoch": 1796944989.205929,
 "main": "532e7b5d941bc82a",
-"missed_runs": 30,
+"missed_runs": 31,
 "n_stops": 8,
 "passed_count": 3,
 "stop_hashes": {
@@ -1156,7 +1182,7 @@
 "instance_id": "095/096|КИЇВ-ПАС.@20261211-0707",
 "last_seen_epoch": 1796975631.829754,
 "main": "3fd6e89a5c8a59b5",
-"missed_runs": 13,
+"missed_runs": 14,
 "n_stops": 11,
 "passed_count": 9,
 "stop_hashes": {
@@ -1182,7 +1208,7 @@
 "instance_id": "095/096|РАХІВ@20261211-0523",
 "last_seen_epoch": 1796980178.963406,
 "main": "f57c30afdb5479a3",
-"missed_runs": 10,
+"missed_runs": 11,
 "n_stops": 10,
 "passed_count": 10,
 "stop_hashes": {
@@ -1207,7 +1233,7 @@
 "instance_id": "097/098|КИЇВ-ПАС.@20261211-0223",
 "last_seen_epoch": 1796948626.923432,
 "main": "4c9d92446c660824",
-"missed_runs": 28,
+"missed_runs": 29,
 "n_stops": 15,
 "passed_count": 1,
 "stop_hashes": {
@@ -1237,7 +1263,7 @@
 "instance_id": "103/104|БЕРЕСТИН@20261211-0123",
 "last_seen_epoch": 1796975631.829754,
 "main": "56d124317c5d2cbb",
-"missed_runs": 13,
+"missed_runs": 14,
 "n_stops": 18,
 "passed_count": 17,
 "stop_hashes": {
@@ -1270,7 +1296,7 @@
 "instance_id": "105/106|КИЇВ-ПАС.@20261211-0223",
 "last_seen_epoch": 1796961192.608195,
 "main": "6fbb498dde605db4",
-"missed_runs": 22,
+"missed_runs": 23,
 "n_stops": 11,
 "passed_count": 9,
 "stop_hashes": {
@@ -1296,7 +1322,7 @@
 "instance_id": "105/106|ОДЕСА-ГОЛОВНА@20261210-2253",
 "last_seen_epoch": 1796948626.923432,
 "main": "18e3e2572edb9d0f",
-"missed_runs": 28,
+"missed_runs": 29,
 "n_stops": 12,
 "passed_count": 8,
 "stop_hashes": {
@@ -1323,7 +1349,7 @@
 "instance_id": "107/108|КИЇВ-ПАС.@20261211-0223",
 "last_seen_epoch": 1796948626.923432,
 "main": "599a8b5b043bbc66",
-"missed_runs": 28,
+"missed_runs": 29,
 "n_stops": 19,
 "passed_count": 13,
 "stop_hashes": {
@@ -1357,7 +1383,7 @@
 "instance_id": "113/114|КИЇВ-ПАС.@20261210-2253",
 "last_seen_epoch": 1796973796.120637,
 "main": "009b5413904da8f1",
-"missed_runs": 14,
+"missed_runs": 15,
 "n_stops": 35,
 "passed_count": 20,
 "stop_hashes": {
@@ -1407,7 +1433,7 @@
 "instance_id": "117/118|КИЇВ-ПАС.@20261211-1223",
 "last_seen_epoch": 1796990865.02531,
 "main": "c7c2f2de15d2d022",
-"missed_runs": 3,
+"missed_runs": 4,
 "n_stops": 8,
 "passed_count": 7,
 "stop_hashes": {
@@ -1430,7 +1456,7 @@
 "instance_id": "119/120|ХЕЛМ@20261211-0123",
 "last_seen_epoch": 1796975631.829754,
 "main": "9732ffc12d312cc8",
-"missed_runs": 13,
+"missed_runs": 14,
 "n_stops": 15,
 "passed_count": 14,
 "stop_hashes": {
@@ -1450,6 +1476,31 @@
 "8": "70851c45cf36f607",
 "9": "8e7ae3c403ddeba5"
 }
+},
+{
+"absent_since": 0,
+"delay_min": 153,
+"departure_date": "11.12",
+"instance_id": "119/120|ХЕЛМ@20261211-1509",
+"last_seen_epoch": 1796994574.533345,
+"main": "37d9c076e72b0323",
+"missed_runs": 0,
+"n_stops": 12,
+"passed_count": 2,
+"stop_hashes": {
+"0": "118c31a50ac404cc",
+"1": "d9a55816d4ccc6cd",
+"10": "bfc85ce500c80c36",
+"11": "069035677807acbb",
+"2": "d3f61be63b7a807d",
+"3": "40d1307c69743859",
+"4": "1125a45b02865b85",
+"5": "7dc82648a955f104",
+"6": "2a505398e2218f33",
+"7": "423c383f28999885",
+"8": "463971cc75918d90",
+"9": "c3c5bcf1ed55b314"
+}
 }
 ],
 "121/122|КИЇВ-ПАС.": [
@@ -1460,7 +1511,7 @@
 "instance_id": "121/122|КИЇВ-ПАС.@20261211-0123",
 "last_seen_epoch": 1796957634.494588,
 "main": "99fd269856aca55a",
-"missed_runs": 24,
+"missed_runs": 25,
 "n_stops": 19,
 "passed_count": 6,
 "stop_hashes": {
@@ -1494,7 +1545,7 @@
 "instance_id": "121/122|МИКОЛАЇВ ПАС.@20261210-2137",
 "last_seen_epoch": 1796933311.760968,
 "main": "7f280678c6b73692",
-"missed_runs": 34,
+"missed_runs": 35,
 "n_stops": 19,
 "passed_count": 8,
 "stop_hashes": {
@@ -1528,7 +1579,7 @@
 "instance_id": "123/124|КИЇВ-ПАС.@20261210-2253",
 "last_seen_epoch": 1796991853.914618,
 "main": "86fb0cc71b1e5188",
-"missed_runs": 2,
+"missed_runs": 3,
 "n_stops": 17,
 "passed_count": 16,
 "stop_hashes": {
@@ -1560,7 +1611,7 @@
 "instance_id": "129/130|МУКАЧЕВО@20261210-2137",
 "last_seen_epoch": 1796948626.923432,
 "main": "b304d4c193eddb34",
-"missed_runs": 28,
+"missed_runs": 29,
 "n_stops": 19,
 "passed_count": 10,
 "stop_hashes": {
@@ -1592,7 +1643,7 @@
 "instance_id": "129/130|МУКАЧЕВО@20261211-0824",
 "last_seen_epoch": 1796975631.829754,
 "main": "451f5b8e7f39f294",
-"missed_runs": 13,
+"missed_runs": 14,
 "n_stops": 19,
 "passed_count": 16,
 "stop_hashes": {
@@ -1626,7 +1677,7 @@
 "instance_id": "131/132|МУКАЧЕВО@20261210-2137",
 "last_seen_epoch": 1796948626.923432,
 "main": "bf2cee467bb544f8",
-"missed_runs": 28,
+"missed_runs": 29,
 "n_stops": 20,
 "passed_count": 10,
 "stop_hashes": {
@@ -1659,7 +1710,7 @@
 "instance_id": "131/132|МУКАЧЕВО@20261211-0824",
 "last_seen_epoch": 1796975631.829754,
 "main": "1e16ebca52db0be1",
-"missed_runs": 13,
+"missed_runs": 14,
 "n_stops": 20,
 "passed_count": 16,
 "stop_hashes": {
@@ -1694,7 +1745,7 @@
 "instance_id": "133/134|КИЇВ-ПАС.@20261211-0123",
 "last_seen_epoch": 1796973796.120637,
 "main": "d516d1a07878b3b8",
-"missed_runs": 14,
+"missed_runs": 15,
 "n_stops": 14,
 "passed_count": 14,
 "stop_hashes": {
@@ -1723,7 +1774,7 @@
 "instance_id": "137/138|КИЇВ-ПАС.@20261210-2208",
 "last_seen_epoch": 1796973796.120637,
 "main": "949e2cf9eabe1800",
-"missed_runs": 14,
+"missed_runs": 15,
 "n_stops": 20,
 "passed_count": 18,
 "stop_hashes": {
@@ -1758,7 +1809,7 @@
 "instance_id": "141/142|ЧЕРНІГІВ@20261210-2208",
 "last_seen_epoch": 1796973796.120637,
 "main": "949e2cf9eabe1800",
-"missed_runs": 14,
+"missed_runs": 15,
 "n_stops": 24,
 "passed_count": 22,
 "stop_hashes": {
@@ -1792,37 +1843,37 @@
 "143/144|КОНОТОП-ПАС.": [
 {
 "absent_since": 0,
-"delay_min": 96,
+"delay_min": 88,
 "departure_date": "11.12",
 "instance_id": "143/144|КОНОТОП-ПАС.@20261211-1309",
-"last_seen_epoch": 1796993532.23385,
-"main": "0344e94780e306f4",
+"last_seen_epoch": 1796994574.533345,
+"main": "2b9918dc5454b106",
 "missed_runs": 0,
 "n_stops": 22,
-"passed_count": 3,
+"passed_count": 4,
 "stop_hashes": {
 "0": "aaaff9bc4f8c2b13",
 "1": "e84f99702014e5ec",
-"10": "3a021973e8840ae7",
-"11": "1dcd3dfa8e9f4a21",
-"12": "908d4b49eca6c584",
-"13": "0b0a6a18a31dce16",
-"14": "886bed4314f06d99",
-"15": "fe7dd22c6cb740db",
-"16": "4505833d877a117d",
-"17": "5e8518d5ab6c4d32",
-"18": "a95d010f1dd86fcb",
-"19": "4b8907773bd68b6d",
+"10": "a687489cc3913b4e",
+"11": "dc6051e0253f3561",
+"12": "8b4c8658219e25c4",
+"13": "c14ec03cc0d0feb0",
+"14": "cb4505c73952aa7a",
+"15": "0a32053c671f4b73",
+"16": "4eed216e3f7fb1bd",
+"17": "3619bfad057dad93",
+"18": "925315730f686541",
+"19": "bf4ef744a39dbf1b",
 "2": "91df1c864ff971a8",
-"20": "c191a6596508f1a4",
-"21": "9eb0743c27e688ef",
-"3": "54550eb151938c6c",
-"4": "b78713252fae1972",
-"5": "f5b68330a8e08d21",
-"6": "563dc114de4fbbe8",
-"7": "095fd5db7a43b5ce",
-"8": "0da08c3fc1fcec76",
-"9": "fa4bb3d6465dd7df"
+"20": "a8a15c22d6079ee8",
+"21": "5c73ef2ffa3121bb",
+"3": "2cc180442b4a5539",
+"4": "38e7ef830bf1ed1e",
+"5": "e26615141236bec8",
+"6": "9e4ea880b5567d0b",
+"7": "bff32999dc9e6877",
+"8": "38922640d4a69a7e",
+"9": "27ba29b419eda697"
 }
 }
 ],
@@ -1834,7 +1885,7 @@
 "instance_id": "143/144|РАХІВ@20261210-2137",
 "last_seen_epoch": 1796948626.923432,
 "main": "59b1f43c2ac74b2f",
-"missed_runs": 28,
+"missed_runs": 29,
 "n_stops": 22,
 "passed_count": 15,
 "stop_hashes": {
@@ -1871,7 +1922,7 @@
 "instance_id": "207/208|ХАРКІВ-ПАС.@20261211-0352",
 "last_seen_epoch": 1796955827.888566,
 "main": "3a939226b58ea097",
-"missed_runs": 25,
+"missed_runs": 26,
 "n_stops": 10,
 "passed_count": 8,
 "stop_hashes": {
@@ -1896,7 +1947,7 @@
 "instance_id": "233/234|ЧЕРНІВЦІ@20261211-0251",
 "last_seen_epoch": 1796980941.422466,
 "main": "a5262a759b7e3a7f",
-"missed_runs": 9,
+"missed_runs": 10,
 "n_stops": 11,
 "passed_count": 10,
 "stop_hashes": {
@@ -1922,7 +1973,7 @@
 "instance_id": "293/294|РАХІВ@20261211-0251",
 "last_seen_epoch": 1796980941.422466,
 "main": "a5262a759b7e3a7f",
-"missed_runs": 9,
+"missed_runs": 10,
 "n_stops": 16,
 "passed_count": 15,
 "stop_hashes": {
@@ -1948,11 +1999,11 @@
 "715/716|КИЇВ-ПАС.": [
 {
 "absent_since": 0,
-"delay_min": 53,
+"delay_min": 56,
 "departure_date": "11.12",
 "instance_id": "715/716|КИЇВ-ПАС.@20261211-1238",
-"last_seen_epoch": 1796993532.23385,
-"main": "1b9741ec363b013b",
+"last_seen_epoch": 1796994574.533345,
+"main": "8f0f666456324235",
 "missed_runs": 0,
 "n_stops": 6,
 "passed_count": 3,
@@ -1960,9 +2011,9 @@
 "0": "7c9adb055aca1edc",
 "1": "b9b4b570eb592f1e",
 "2": "adfc70378370c1d3",
-"3": "e3918de7ef301ce2",
-"4": "7e8beed81761dc54",
-"5": "5a40bb3492efc730"
+"3": "cd92aa586d41941a",
+"4": "c4ace77078d71201",
+"5": "ae454d6ef57f0529"
 }
 }
 ],
@@ -1974,7 +2025,7 @@
 "instance_id": "731/732|КАМ'ЯНСЬКЕ-ПАС.@20261210-2137",
 "last_seen_epoch": 1796945930.358215,
 "main": "5869b84c568f9eec",
-"missed_runs": 29,
+"missed_runs": 30,
 "n_stops": 0,
 "passed_count": 0,
 "stop_hashes": {}
@@ -1988,7 +2039,7 @@
 "instance_id": "731/732|КИЇВ-ПАС.@20261211-1038",
 "last_seen_epoch": 1796987379.244134,
 "main": "aef023f955f3bb0e",
-"missed_runs": 6,
+"missed_runs": 7,
 "n_stops": 7,
 "passed_count": 6,
 "stop_hashes": {
@@ -2010,7 +2061,7 @@
 "instance_id": "743/744|ДАРНИЦЯ@20261211-1407",
 "last_seen_epoch": 1796991853.914618,
 "main": "c95c437b381b5edf",
-"missed_runs": 2,
+"missed_runs": 3,
 "n_stops": 10,
 "passed_count": 9,
 "stop_hashes": {
@@ -2035,7 +2086,7 @@
 "instance_id": "749/750|КИЇВ-ПАС.@20261210-2137",
 "last_seen_epoch": 1796944989.205929,
 "main": "7575a7e48a45a112",
-"missed_runs": 30,
+"missed_runs": 31,
 "n_stops": 8,
 "passed_count": 7,
 "stop_hashes": {
@@ -2051,34 +2102,34 @@
 },
 {
 "absent_since": 0,
-"delay_min": 76,
+"delay_min": 81,
 "departure_date": "11.12",
 "instance_id": "749/750|КИЇВ-ПАС.@20261211-1309",
-"last_seen_epoch": 1796993532.23385,
-"main": "3d6d44958d7fe2a6",
+"last_seen_epoch": 1796994574.533345,
+"main": "3c8b5450e6af885e",
 "missed_runs": 0,
 "n_stops": 8,
 "passed_count": 2,
 "stop_hashes": {
 "0": "fe32895c3f6e0a07",
 "1": "cd2b1794c53ecd79",
-"2": "dd985fca91ab3a68",
-"3": "5b0ce9b305e5d1c3",
-"4": "ce62f44640de122b",
-"5": "88cdcf3ca4666164",
-"6": "dc0f98601f2f92c2",
-"7": "a9fb2b482e8f1881"
+"2": "7199ea2a2b96083e",
+"3": "db9e84f647be9502",
+"4": "0ec52ef55bb449b2",
+"5": "25b3aa9df926e71c",
+"6": "cda08af2f096a2d8",
+"7": "6f2d30d95cb595b4"
 }
 }
 ],
 "749/750|УЖГОРОД": [
 {
 "absent_since": 0,
-"delay_min": 35,
+"delay_min": 33,
 "departure_date": "11.12",
 "instance_id": "749/750|УЖГОРОД@20261211-0638",
-"last_seen_epoch": 1796993532.23385,
-"main": "91a772b97e28ba6a",
+"last_seen_epoch": 1796994574.533345,
+"main": "e5e6d3e6b449f5e4",
 "missed_runs": 0,
 "n_stops": 8,
 "passed_count": 7,
@@ -2090,18 +2141,18 @@
 "4": "1bd195cf23b6173d",
 "5": "a5fccd7bb83a6929",
 "6": "88ff90e76fc65665",
-"7": "92a0da3969d43feb"
+"7": "dc2f66489188fb2f"
 }
 }
 ],
 "773/774|ЖМЕРИНКА-ПАС.": [
 {
 "absent_since": 0,
-"delay_min": 104,
+"delay_min": 102,
 "departure_date": "11.12",
 "instance_id": "773/774|ЖМЕРИНКА-ПАС.@20261211-1339",
-"last_seen_epoch": 1796993532.23385,
-"main": "468b03a6ee6f7ddc",
+"last_seen_epoch": 1796994574.533345,
+"main": "0990f88b7e0ab7c7",
 "missed_runs": 0,
 "n_stops": 19,
 "passed_count": 15,
@@ -2113,10 +2164,10 @@
 "12": "b38966dd5b040de4",
 "13": "c19d09ad3be39c58",
 "14": "b1e71ed878f60668",
-"15": "0ca9dc9e9084cbcd",
-"16": "0fde99d0c354d6cf",
-"17": "77b6b3808fb337ff",
-"18": "b7c4c74d0674f412",
+"15": "d733c3eae0a5d110",
+"16": "1711e68cac740ffd",
+"17": "015a07f94c4446ee",
+"18": "c3b0db17bdff06b5",
 "2": "7529331cdfe2f28e",
 "3": "a43b7fe21bcc07e1",
 "4": "f2aecbc63bded670",
@@ -2136,7 +2187,7 @@
 "instance_id": "789/790|КРОПИВНИЦЬКИЙ@20261211-0251",
 "last_seen_epoch": 1796961192.608195,
 "main": "4a00437044bca833",
-"missed_runs": 22,
+"missed_runs": 23,
 "n_stops": 6,
 "passed_count": 5,
 "stop_hashes": {
@@ -2157,7 +2208,7 @@
 "instance_id": "791/792|КРЕМЕНЧУК-ПАС.@20261211-0251",
 "last_seen_epoch": 1796961192.608195,
 "main": "4a00437044bca833",
-"missed_runs": 22,
+"missed_runs": 23,
 "n_stops": 6,
 "passed_count": 5,
 "stop_hashes": {
